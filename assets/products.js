@@ -72,7 +72,7 @@ window.MODELS = [
 
 // კონტაქტი — შეცვალე ნამდვილით
 window.SHOP = {
-  name: "teslaparts.ge",
+  name: "DTP.ge",
   whatsapp: "995500000000", // [შესაცვლელი] ნომერი ქვეყნის კოდით, + და სივრცეების გარეშე
   phoneDisplay: "[+995 5XX XX XX XX]",
   hours: "ორშ–შაბ [11:00–19:00]",

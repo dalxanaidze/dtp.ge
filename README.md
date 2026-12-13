@@ -1,4 +1,4 @@
-# teslaparts.ge
+# DTP.ge
 
 Tesla-ს ნაწილების მაღაზიის სტატიკური საიტი (HTML/CSS/JS, build არ სჭირდება).
 
