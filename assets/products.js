@@ -37,7 +37,9 @@ window.PRODUCTS = [
   { id: "lower-arm-banana-left", name: "წინა ქვედა ბერკეტი („ბანანი“), მარცხენა", oe: "1044351-00-C-X", models: ["Model 3"], years: "2018–2021",
     category: "chassis", quality: "original", stock: "order", price: 359, image: "" },
   { id: "lower-arm-banana-right", name: "წინა ქვედა ბერკეტი („ბანანი“), მარჯვენა", oe: "1044356-00-C-X", models: ["Model 3"], years: "2018–2021",
-    category: "chassis", quality: "original", stock: "order", price: 359, image: "" }
+    category: "chassis", quality: "original", stock: "order", price: 359, image: "" },
+  { id: "charge-door-eu", name: "დამტენი პორტის ხუფი ძრავით, კომპლექტი (EU)", oe: "1505514-00-D-X", models: ["Model 3"], years: "2018–2021",
+    category: "electrical", quality: "original", stock: "order", price: 245, image: "" }
 ];
 
 window.CATEGORIES = [
