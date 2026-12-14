@@ -9,7 +9,8 @@
     body: '<path d="M3 15l2-5c1-2 3-3 5-3h4c2 0 4 1 5 3l2 5v3H3Z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/>',
     chassis: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v5M12 15v5M4 12h5M15 12h5"/>',
     interior: '<path d="M7 3h6l1 9H8Z"/><path d="M6 12h10l2 5H6Z"/><path d="M7 17v4M16 17v4"/>',
-    electrical: '<path d="M13 2L5 13h6l-1 9 8-11h-6Z"/>'
+    electrical: '<path d="M13 2L5 13h6l-1 9 8-11h-6Z"/>',
+    accessories: '<path d="M4 13c0-4 4-7 8-7s8 3 8 7"/><path d="M3 13h18"/><path d="M8 17h8"/>'
   };
   var CAR = {
     sedan: 'M6 32c2-6 10-9 22-10l20-10c14-4 40-4 56 4l16 7c8 1 14 4 14 9v4H6Z',
