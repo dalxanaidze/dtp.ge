@@ -51,7 +51,19 @@ window.PRODUCTS = [
   { id: "park-sensor-y-center", name: "პარკინგის სენსორი, ცენტრალური", oe: "2525002-01-D-X", models: ["Model Y"], years: "2021-დან",
     category: "electrical", quality: "original", stock: "order", price: 46, image: "" },
   { id: "park-sensor-y-side", name: "პარკინგის სენსორი, გვერდითი", oe: "2525001-01-D-X", models: ["Model Y"], years: "2021-დან",
-    category: "electrical", quality: "original", stock: "order", price: 46, image: "" }
+    category: "electrical", quality: "original", stock: "order", price: 46, image: "" },
+  { id: "stab-link-3-left", name: "სტაბილიზატორის სტოიკა, წინა, მარცხენა", oe: "1044391-00-D-X", models: ["Model 3"], years: "2018–2021",
+    category: "chassis", quality: "original", stock: "order", price: 79, image: "assets/img/link.jpg" },
+  { id: "stab-link-3-right", name: "სტაბილიზატორის სტოიკა, წინა, მარჯვენა", oe: "1044396-00-D-X", models: ["Model 3"], years: "2018–2021",
+    category: "chassis", quality: "original", stock: "order", price: 79, image: "assets/img/link.jpg" },
+  { id: "stab-link-y-left", name: "სტაბილიზატორის სტოიკა, წინა, მარცხენა", oe: "1188391-00-B-X", models: ["Model Y"], years: "2021-დან",
+    category: "chassis", quality: "original", stock: "order", price: 79, image: "assets/img/link.jpg" },
+  { id: "stab-link-y-right", name: "სტაბილიზატორის სტოიკა, წინა, მარჯვენა", oe: "1188396-00-B-X", models: ["Model Y"], years: "2021-დან",
+    category: "chassis", quality: "original", stock: "order", price: 79, image: "assets/img/link.jpg" },
+  { id: "rear-arms-kit", name: "უკანა ბერკეტების კომპლექტი (4 ც., ერთი მხარე)", oe: "1044441 / 1044427 / 1044423 / 1044431", models: ["Model 3", "Model Y"], years: "2018-დან",
+    category: "chassis", quality: "original", stock: "order", price: 175, image: "assets/img/reararm.jpg" },
+  { id: "rear-camera", name: "უკანა კამერა (საბარგულზე)", oe: "1095949-00-E", models: ["Model 3", "Model Y"], years: "2018-დან",
+    category: "electrical", quality: "analog", stock: "order", price: 319, image: "assets/img/rearcam.jpg" }
 ];
 
 window.CATEGORIES = [
