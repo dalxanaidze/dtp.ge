@@ -39,7 +39,7 @@ window.PRODUCTS = [
   { id: "lower-arm-banana-right", name: "წინა ქვედა ბერკეტი („ბანანი“), მარჯვენა", oe: "1044356-00-C-X", models: ["Model 3"], years: "2018–2021",
     category: "chassis", quality: "original", stock: "order", price: 184, image: "" },
   { id: "charge-door-eu", name: "დამტენი პორტის ხუფი ძრავით, კომპლექტი (EU)", oe: "1505514-00-D-X", models: ["Model 3"], years: "2018–2021",
-    category: "electrical", quality: "original", stock: "order", price: 245, image: "" },
+    category: "electrical", quality: "original", stock: "order", price: 245, image: "assets/img/charge-door.jpg" },
   { id: "side-camera-left", name: "გვერდითა კამერა (ფრთაზე), მარცხენა", oe: "1125106-77-E-X", models: ["Model 3", "Model Y"], years: "2021-დან",
     category: "electrical", quality: "original", stock: "order", price: 345, image: "assets/img/camera.jpg" },
   { id: "side-camera-right", name: "გვერდითა კამერა (ფრთაზე), მარჯვენა", oe: "1125107-77-E-X", models: ["Model 3", "Model Y"], years: "2021-დან",
